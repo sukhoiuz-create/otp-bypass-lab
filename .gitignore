@@ -1,13 +1,4 @@
-# Python virtual environment
 venv/
 __pycache__/
 *.pyc
-
-# Log fayllari (ulgarilar runtime'da yaratiladi, repoda saqlamaymiz)
 logs/*.log
-
-# OS / muharrir fayllari
-.DS_Store
-*.swp
-.vscode/
-.idea/
